@@ -76,6 +76,8 @@ flowchart TD
 - **Consequential Action Gate**: Applications are submitted manually by you on employer portals. Tracker logging is strictly blocked until explicit confirmation is provided (`user_confirmed=True`).
 - **Automated ATS & Layout Verification**: Validates CVs are **exactly 2 pages** and cover letters are **exactly 1 page** with ATS-readable text layers (`verify_pdf.py`).
 - **Adversarial Prompt-Injection Defense**: Screens job listings for hidden instructions, invisible fonts, CSS concealment, and tracking tokens before model processing (`posting_guard.py`).
+- **Read-Only Daily Pipeline Digest (`tools/daily_digest.py`)**: Summarizes drafted dossiers, pending reviews, cloud-sync parity, and stale follow-up alerts (>7 days) with zero disk mutations — ready for CLI or scheduled morning briefings.
+- **Human-in-the-Loop Companion Architecture**: Supports decoupled review surfaces (native desktop/mobile readers, 2-page spread web reviewers, and browser autofill helpers) reading conflict-free per-role JSON verdicts while strictly stopping before employer portal submission.
 - **Claude Code Plugin & Slash Commands**: Ships with pre-configured slash commands (`/career:status`, `/career:eval`, `/career:draft`, `/career:log`, `/career:interview`).
 
 ---
